@@ -28,6 +28,9 @@ MIA-Sig should have created the following 10 files in a directory ${data_dir}:
 * GSM3347525NRT.frags.sorted.bed
 
 ## Run 'Enrichment test'
+
+<img src="https://github.com/TheJacksonLaboratory/mia-sig/blob/master/images/MIA-Sig_enrichmenttest.png" width="700">
+
 `$ pwd` <br>
 /projects/kimm/miasig/data <br>
 `$ source miasig_conf.sh`  <br>
@@ -52,7 +55,7 @@ To visualize results on Juicebox, create .hic files on 'PASS', 'FAIL', 'ALL' cat
 
 We now have 3 .hic files:
 * GSM3347525NRT_chr2L_FDR_0.1_pseudoGEM_1000_enrichTest_ALL_allpairs.hic
-* GSM3347525NRT_chr2L_FDR_0.1_pseudoGEM_1000_enrichTest_PASS_allpairs.hic
+* GSM3347525NRT_chr2L_FDR_0.1_pseudoGEM_1000_enrichTest_FAIL_allpairs.hic
 * GSM3347525NRT_chr2L_FDR_0.1_pseudoGEM_1000_enrichTest_PASS_allpairs.hic
 
 ## Conclusion
