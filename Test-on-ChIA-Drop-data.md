@@ -6,7 +6,9 @@
 This file was downloaded from the GEO site ([GSE109355](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE109355)), and filtered to only keep data in chr2L.  
 
 ## Run 'Distance test'
-We run the distance test to call statistically significant chromatin complexes.
+We run the distance test to call statistically significant chromatin complexes and to remove 'multiplets', droplets with more than one chromatin complex.
+
+![](https://github.com/TheJacksonLaboratory/mia-sig/blob/master/images/MIA-Sig_distancetest.png)
 
 `$ pwd` <br>
 /projects/kimm/miasig/data <br>
@@ -37,6 +39,10 @@ We now have 3 .hic files:
 * GSM3347523T_FDR_0.1_ratiothresh_2_pseudoGEM_100000_distTest_ALL_allpairs.hic
 
 ## Run 'TAD caller'
+We call TADs directly from multiplex data. Results look something like this:
+
+<img src="https://github.com/TheJacksonLaboratory/mia-sig/blob/master/images/MIA-Sig_tads.png" width="300">
+
 `$ pwd` <br>
 /projects/kimm/miasig/data <br>
 `$ source miasig_conf.sh`  <br>
@@ -69,6 +75,10 @@ Resulting annotated master file is:
 * GSM3347523T_FDR_0.1_ratiothresh_2_pseudoGEM_100000_distTest_master_PASS_annot.txt
 
 ## Run 'Inter-TAD binomial test'
+We next identify subsets of TADs that are frequently in contact. 
+
+<img src="https://github.com/TheJacksonLaboratory/mia-sig/blob/master/images/MIA-Sig_binomialtest.png" width="500">
+
 `$ pwd` <br>
 /projects/kimm/miasig/data <br>
 `$ source miasig_conf.sh`  <br>
