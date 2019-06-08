@@ -9,6 +9,8 @@ It can
 * identify subsets of TADs frequently in contact
 * assess significance of protein-enriched complexes by the enrichment test
 
+![](https://github.com/TheJacksonLaboratory/mia-sig/blob/master/MIA-Sig_overview.png)
+
 MIA-Sig has been tested on ChIA-Drop and RNAPII ChIA-Drop ([Zheng et al.](https://www.nature.com/articles/s41586-019-0949-1), 2019) data, and can potentially be applied to GAM ([Beagrie et al.](https://www.nature.com/articles/nature21411), 2017) and SPRITE ([Quinodoz et al.](https://www.sciencedirect.com/science/article/pii/S0092867418306366?via%3Dihub), 2018) data. 
 
 ## Get acquainted
@@ -19,12 +21,15 @@ MIA-Sig has been tested on ChIA-Drop and RNAPII ChIA-Drop ([Zheng et al.](https:
 * Read MIA-Sig preprint for algorithmic details: <br>
 
 * Browse through MIA-Sig results: <br>
+[miasig_files](https://www.dropbox.com/sh/5js44m0to13eqwg/AAAqv8EwaXz0JSilHrIxxghTa?dl=0) Dropbox folder contains ChIA-Drop and RNAPII ChIA-Drop data and results presented in our preprint.  Feel free to visualize results on Juicebox by downloading the .hic files.
 
 ## Get started
-1. Install pre-requisites.
-2. Download MIA-Sig scripts. 
+1. [Install dependencies](https://github.com/TheJacksonLaboratory/mia-sig/wiki/Install-dependencies).
+2. [Set up MIA-Sig](https://github.com/TheJacksonLaboratory/mia-sig/wiki/Set-up-MIA-Sig). 
 3. Follow tutorials to run test datasets.
-4. Use MIA-Sig for your own project.
+* [ChIA-Drop data](https://github.com/TheJacksonLaboratory/mia-sig/wiki/Test-on-ChIA-Drop-data)
+* [RNAPII ChIA-Drop data](https://github.com/TheJacksonLaboratory/mia-sig/wiki/Test-on-RNAPII-ChIA-Drop-data)
+4. Use MIA-Sig in your own projects.
 
 ## Contact
 Contact Minji (minji.kim@jax.org) for questions or comments.
