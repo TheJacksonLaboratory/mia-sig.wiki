@@ -9,7 +9,7 @@ It can
 * identify subsets of TADs frequently in contact
 * assess significance of protein-enriched complexes by the enrichment test
 
-![](https://github.com/TheJacksonLaboratory/mia-sig/blob/master/MIA-Sig_overview.png)
+![](https://github.com/TheJacksonLaboratory/mia-sig/blob/master/images/MIA-Sig_overview.png)
 
 MIA-Sig has been tested on ChIA-Drop and RNAPII ChIA-Drop ([Zheng et al.](https://www.nature.com/articles/s41586-019-0949-1), 2019) data, and can potentially be applied to GAM ([Beagrie et al.](https://www.nature.com/articles/nature21411), 2017) and SPRITE ([Quinodoz et al.](https://www.sciencedirect.com/science/article/pii/S0092867418306366?via%3Dihub), 2018) data. 
 
