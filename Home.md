@@ -21,7 +21,7 @@ MIA-Sig has been tested on ChIA-Drop and RNAPII ChIA-Drop ([Zheng et al.](https:
 * Read MIA-Sig preprint for algorithmic details: <br>
 
 * Browse through MIA-Sig results: <br>
-[miasig_files](https://www.dropbox.com/sh/5js44m0to13eqwg/AAAqv8EwaXz0JSilHrIxxghTa?dl=0) Dropbox folder contains ChIA-Drop and RNAPII ChIA-Drop data and results presented in our preprint.  Feel free to visualize results on Juicebox by downloading the .hic files.
+[miasig_files](https://www.dropbox.com/sh/5js44m0to13eqwg/AAAqv8EwaXz0JSilHrIxxghTa?dl=0) Dropbox folder contains ChIA-Drop and RNAPII ChIA-Drop data and results presented in our preprint.  Feel free to visualize results on [Juicebox](https://www.aidenlab.org/juicebox/) by downloading the .hic files.
 
 ## Get started
 1. [Install dependencies](https://github.com/TheJacksonLaboratory/mia-sig/wiki/Install-dependencies).
