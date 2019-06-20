@@ -22,7 +22,7 @@ MIA-Sig has been tested on ChIA-Drop and RNAPII ChIA-Drop ([Zheng et al.](https:
 [Multiplex chromatin interaction analysis by signal processing and statistical algorithms](https://www.biorxiv.org/content/10.1101/665232v1), Kim et al., _bioRxiv_, 2019
 
 * Browse through MIA-Sig results: <br>
-[miasig_files](https://www.dropbox.com/sh/5js44m0to13eqwg/AAAqv8EwaXz0JSilHrIxxghTa?dl=0) Dropbox folder contains ChIA-Drop and RNAPII ChIA-Drop data and results presented in our preprint.  Feel free to visualize results on [Juicebox](https://www.aidenlab.org/juicebox/) by downloading the .hic files.
+[miasig_files](https://thejacksonlaboratory.box.com/s/hmj9p227q22g91iemw3k7o1i655xeghn) Box Sync folder contains  data and results presented in our preprint.  Feel free to visualize results on [Juicebox](https://www.aidenlab.org/juicebox/) by downloading the .hic files.
 
 ## Get started
 1. [Install dependencies](https://github.com/TheJacksonLaboratory/mia-sig/wiki/Install-dependencies).
