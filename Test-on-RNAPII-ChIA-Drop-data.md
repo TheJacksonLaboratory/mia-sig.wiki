@@ -1,5 +1,5 @@
 ## Download
-1. Download **GSM3347525NRT.txt.gz** file from this [link](https://www.dropbox.com/sh/5js44m0to13eqwg/AAAqv8EwaXz0JSilHrIxxghTa?dl=0) to your **./miasig/data/** folder. 
+1. Download **GSM3347525NRT.txt.gz** file from this [link](https://thejacksonlaboratory.box.com/s/hmj9p227q22g91iemw3k7o1i655xeghn) to your **./miasig/data/** folder. 
 2. Decompress the file by typing: <br>
    `$ gunzip GSM3347525NRT.txt.gz` <br>
 
