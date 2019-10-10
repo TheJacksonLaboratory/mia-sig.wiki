@@ -61,7 +61,9 @@ We now have 3 .hic files:
 ## (optional) Generate useful plot
 To characterize the data and algorithms further, we have a script to generate some plots after running the enrichment test.
 
-`$ python plot_rnapii_chiadrop.py GSM3347525NR_chr2L /projects/kimm/chiadropfilter/data/GSM3347525NR_EnrichTest_FDR_0.1/ GSM3347525NR_chr2L_FDR_0.1_pseudoGEM_1000_enrichTest_null.txt GSM3347525NR_chr2L_FDR_0.1_pseudoGEM_5000_enrichTest_master.txt`  <br>
+`$ source miasig_conf.sh`  <br>
+
+`$ python plot_rnapii_chiadrop.py GSM3347525NR_chr2L ${data_dir}GSM3347525NR_EnrichTest_FDR_0.1/ GSM3347525NR_chr2L_FDR_0.1_pseudoGEM_1000_enrichTest_null.txt GSM3347525NR_chr2L_FDR_0.1_pseudoGEM_5000_enrichTest_master.txt`  <br>
 <br>
 
 The script generates 2 .pdf files:
