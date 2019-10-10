@@ -87,6 +87,33 @@ We next identify subsets of TADs that are frequently in contact.
 MIA-Sig assesses significance of multi-TAD interactions and stores them in:
 * GSM3347523T_interTAD_BinomTest_sig.tsv
 
+## (optional) Generate plots
+To characterize the data and algorithms further, we have a script to generate some plots after running the distance test.
+
+We tested the script with python v3.6.6 with packages numpy, matplotlib.pyplot, scipy.stats.kde. 
+
+`$ source miasig_conf.sh`  <br>
+
+`$ cat ${data_dir}GSM3347523_DistTest_FDR_0.1/*_pseudo_* > GSM3347523_FDR_0.1_ratiothresh_2_pseudoGEM_100000_distTest_pseudo.txt `  <br>
+`$ python plot_dist_test_results.py GSM3347523 ${data_dir}GSM3347523_DistTest_FDR_0.1/ GSM3347523_FDR_0.1_ratiothresh_2_pseudoGEM_100000_distTest_pseudo.txt GSM3347523_FDR_0.1_ratiothresh_2_pseudoGEM_100000_distTest_master.txt  `  <br>
+<br>
+
+The script generates 14 .pdf files:
+* GSM3347523_entropy_filt_boxplot_set1.pdf (Supp. Figure S3a)
+* GSM3347523_entropy_filt_boxplot_set2.pdf (Supp. Figure S3b)
+* GSM3347523_fail_f2f_all.pdf (Supp. Figure S2b)
+* GSM3347523_fail_f2f_by_fnum.pdf (Supp. Figure S2b)
+* GSM3347523_fail_fragnum.pdf (Supp. Figure S2c)
+* GSM3347523_orig_f2f_all.pdf (Supp. Figure S2b)
+* GSM3347523_orig_f2f_by_fnum.pdf (Supp. Figure S2b)
+* GSM3347523_orig_fragnum.pdf (Supp. Figure S2c)
+* GSM3347523_original_vs_pass_distance_ecdf.pdf (Figure 1e)
+* GSM3347523_pass_f2f_all.pdf (Supp. Figure S2b)
+* GSM3347523_pass_f2f_by_fnum.pdf (Supp. Figure S2b)
+* GSM3347523_pass_fragnum.pdf (Supp. Figure S2c)
+* GSM3347523_pseudonull_f2f_all.pdf (Supp. Figure S1b)
+* GSM3347523_pseudonull_f2f_by_fnum.pdf (Supp. Figure S1b)
+
 ## Conclusion
 
-If any parts are unclear or did not run as expected, report a bug. 
+If any parts are unclear or did not run as expected, report a bug on the Issues page. 
