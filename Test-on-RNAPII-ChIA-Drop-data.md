@@ -69,8 +69,8 @@ We tested the script with python v3.6.6 with packages numpy, matplotlib.pyplot.
 <br>
 
 The script generates 2 .pdf files:
-* GSM3347525NR_chr2L_enrichment_score_null_obs_ecdf.pdf (Supplementary Figure S8c)
-* GSM3347525NR_chr2L_enrichment_score_null_obs_hist_max100.pdf (Supplementary Figure S8d)
+* GSM3347525NR_chr2L_enrichment_score_null_obs_ecdf.pdf (Supp. Figure S8c)
+* GSM3347525NR_chr2L_enrichment_score_null_obs_hist_max100.pdf (Supp. Figure S8d)
 
 
 ## Conclusion
