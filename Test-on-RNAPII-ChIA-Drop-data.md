@@ -58,6 +58,17 @@ We now have 3 .hic files:
 * GSM3347525NRT_chr2L_FDR_0.1_pseudoGEM_1000_enrichTest_FAIL_allpairs.hic
 * GSM3347525NRT_chr2L_FDR_0.1_pseudoGEM_1000_enrichTest_PASS_allpairs.hic
 
+## (optional) Generate useful plot
+To characterize the data and algorithms further, we have a script to generate some plots after running the enrichment test.
+
+`$ python plot_rnapii_chiadrop.py GSM3347525NR_chr2L /projects/kimm/chiadropfilter/data/GSM3347525NR_EnrichTest_FDR_0.1/ GSM3347525NR_chr2L_FDR_0.1_pseudoGEM_1000_enrichTest_null.txt GSM3347525NR_chr2L_FDR_0.1_pseudoGEM_5000_enrichTest_master.txt`  <br>
+<br>
+
+The script generates 2 .pdf files:
+* GSM3347525NR_chr2L_enrichment_score_null_obs_ecdf.pdf (corresponding to Supplementary Figure S8c)
+* GSM3347525NR_chr2L_enrichment_score_null_obs_hist_max100.pdf (corresponding to Supplementary Figure S8d)
+
+
 ## Conclusion
 
-If any parts are unclear or did not run as expected, report a bug. 
+If any parts are unclear or did not run as expected, report a bug on the Issues page. 
