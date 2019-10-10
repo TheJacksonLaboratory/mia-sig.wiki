@@ -61,14 +61,16 @@ We now have 3 .hic files:
 ## (optional) Generate useful plot
 To characterize the data and algorithms further, we have a script to generate some plots after running the enrichment test.
 
+We tested the script with python v3.6.6 with packages numpy, matplotlib.pyplot. 
+
 `$ source miasig_conf.sh`  <br>
 
-`$ python plot_rnapii_chiadrop.py GSM3347525NR_chr2L ${data_dir}GSM3347525NR_EnrichTest_FDR_0.1/ GSM3347525NR_chr2L_FDR_0.1_pseudoGEM_1000_enrichTest_null.txt GSM3347525NR_chr2L_FDR_0.1_pseudoGEM_5000_enrichTest_master.txt`  <br>
+`$ python plot_enrich_test_results.py GSM3347525NR_chr2L ${data_dir}GSM3347525NR_EnrichTest_FDR_0.1/ GSM3347525NR_chr2L_FDR_0.1_pseudoGEM_1000_enrichTest_null.txt GSM3347525NR_chr2L_FDR_0.1_pseudoGEM_5000_enrichTest_master.txt`  <br>
 <br>
 
 The script generates 2 .pdf files:
-* GSM3347525NR_chr2L_enrichment_score_null_obs_ecdf.pdf (corresponding to Supplementary Figure S8c)
-* GSM3347525NR_chr2L_enrichment_score_null_obs_hist_max100.pdf (corresponding to Supplementary Figure S8d)
+* GSM3347525NR_chr2L_enrichment_score_null_obs_ecdf.pdf (Supplementary Figure S8c)
+* GSM3347525NR_chr2L_enrichment_score_null_obs_hist_max100.pdf (Supplementary Figure S8d)
 
 
 ## Conclusion
